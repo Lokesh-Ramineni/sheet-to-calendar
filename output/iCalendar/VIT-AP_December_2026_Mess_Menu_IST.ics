@@ -1,0 +1,946 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIT-AP//December 2026 Mess Menu//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VIT-AP Mess Menu - December 2026
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+X-LIC-LOCATION:Asia/Kolkata
+BEGIN:STANDARD
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:Breakfast---Day-1-2026-12-01@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261201T071500
+DTEND;TZID=Asia/Kolkata:20261201T091500
+SUMMARY:Breakfast - Day 1
+DESCRIPTION:Shavige Bath | Paneer Paratha - 2 Pcs Thin | Peanut Chutney | Thick Curd\, Mango Pickle | Brown Bread+butter+Jam | Sprouts (1 small cup) | Egg Bhurji (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-1-2026-12-01@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261201T123000
+DTEND;TZID=Asia/Kolkata:20261201T141500
+SUMMARY:Lunch - Day 1
+DESCRIPTION:Onions & Lemon Salad | Chapathi | White Rice | Dal Fry | Chicken Dum Biryani/Paneer Dum Biryani | Chicken Thick Gravy / Hyderabadi Mirchi Ka Salan | Tomato Rasam | Onion Raitha | Triangular Fryums | Mint Lemon Jal Jeera Drink (200 ml) | Fresh Gongura Chutney | Basundhi (60 ml)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-1-2026-12-01@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261201T163000
+DTEND;TZID=Asia/Kolkata:20261201T181500
+SUMMARY:Snacks - Day 1
+DESCRIPTION:Cup Cake (Egg Less) 2 Pcs (1)\, Dahi Puri (8 Pcs)\, Onions (15\, 29) | Masala Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-1-2026-12-01@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261201T191500
+DTEND;TZID=Asia/Kolkata:20261201T210000
+SUMMARY:Dinner - Day 1
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Pesara Pappu | Radish Sambar | Ragi Idly\, Groundnut Chutney | Dondakaya Stir Fry | Vegetable Kurma Gravy | Thick Curd | Papaya Cut Fruit | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-2-2026-12-02@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261202T071500
+DTEND;TZID=Asia/Kolkata:20261202T091500
+SUMMARY:Breakfast - Day 2
+DESCRIPTION:Ghee + Veg Pongal | Bhature - 2 Pcs Big | Groundnut Chutney\, Sambar | Chole Curry | White Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-2-2026-12-02@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261202T123000
+DTEND;TZID=Asia/Kolkata:20261202T141500
+SUMMARY:Lunch - Day 2
+DESCRIPTION:Boiled Chana Salad with Onion & Tomato | Chapathi | White Rice | Palak Dal | Brinjal Sambar | Tomato Rice | Pesara Punugulu Curry (Pakka Andhra Style) | Capsicum Tomato Masala | Fryums | Butter Milk | Sorakaya Perugu Chutney | Jilebi | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-2-2026-12-02@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261202T163000
+DTEND;TZID=Asia/Kolkata:20261202T181500
+SUMMARY:Snacks - Day 2
+DESCRIPTION:Dry Maggi (Non-Sticky) | Tomato Sauce | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-2-2026-12-02@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261202T191500
+DTEND;TZID=Asia/Kolkata:20261202T210000
+SUMMARY:Dinner - Day 2
+DESCRIPTION:Onions & Lemon Salad | Roti | White Rice | Pesara Pappu | Andhra Charu | Bhagara Rice | Hyderabadi Chicken Curry (Non-Veg) | Paneer Butter Masala (Veg) | Ladies Finger Boiled Fry | Thick Curd | Water Melon Cut Fruit | Radish Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-3-2026-12-03@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261203T070000
+DTEND;TZID=Asia/Kolkata:20261203T090000
+SUMMARY:Breakfast - Day 3
+DESCRIPTION:Onion Dosa (3)\, Masala Dosa (17) - 2 Pcs Std Size | Vada Pav | Coconut Chutney | Mint Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-3-2026-12-03@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261203T123000
+DTEND;TZID=Asia/Kolkata:20261203T141500
+SUMMARY:Lunch - Day 3
+DESCRIPTION:Carrot & Cucumber Salad | Roti | White Rice | Dosakaya Pappu | Beetroot Tomato Rasam | Bisbele Bath | Kakarakaya (Bitter Gourd) Fry | Rajma Masala | Potato Chips | Dahi Vada | Dosakaya Tomato Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-3-2026-12-03@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261203T163000
+DTEND;TZID=Asia/Kolkata:20261203T181500
+SUMMARY:Snacks - Day 3
+DESCRIPTION:Aloo Samosa 1 Big Pc | Tomato Sauce\, Salt Mirchi | Ginger Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-3-2026-12-03@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261203T191500
+DTEND;TZID=Asia/Kolkata:20261203T210000
+SUMMARY:Dinner - Day 3
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Dal Makhani | Kadamba Sambar | Mushroom Biryani | Cluster Beans Coconut Fry | Aloo Mutter Curry | Thick Curd | Banana Fruit | Ginger Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-4-2026-12-04@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261204T070000
+DTEND;TZID=Asia/Kolkata:20261204T090000
+SUMMARY:Breakfast - Day 4
+DESCRIPTION:Pesarattu Thin 2 Pcs Std Size | Tomato Suji Upma | Coconut Chutney | Ginger Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Masala Onion Omlet  (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-4-2026-12-04@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261204T123000
+DTEND;TZID=Asia/Kolkata:20261204T141500
+SUMMARY:Lunch - Day 4
+DESCRIPTION:Onions & Lemon Salad | Palak Roti | White Rice | Amaranthus Dal | Pachi Pulusu | Bhagara Rice | Kadai Chicken | Kadai Paneer | Vegetable Jalfrezi | Papad | Butter Milk | Fresh Vegetable Chutney | Semiya Sabhudhana Kheer (4)\, Double ka Meeta (18)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-4-2026-12-04@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261204T163000
+DTEND;TZID=Asia/Kolkata:20261204T181500
+SUMMARY:Snacks - Day 4
+DESCRIPTION:Bhelpuri | Ginger Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-4-2026-12-04@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261204T191500
+DTEND;TZID=Asia/Kolkata:20261204T210000
+SUMMARY:Dinner - Day 4
+DESCRIPTION:Beetroot & Carrot Salad | Chapathi | White Rice | Tomato Dal | Garlic Rasam | Broken Wheat Rava Upma\, Coconut Chutney | Bottle Guard Chana Dal Fry | Aloo Mutter Curry | Thick Curd | Pine Apple Cut Fruit | Lemon Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-5-2026-12-05@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261205T070000
+DTEND;TZID=Asia/Kolkata:20261205T090000
+SUMMARY:Breakfast - Day 5
+DESCRIPTION:Medu Vada (Big size 3pcs\, if not 4pcs) | Pav Bhaji | Sambar | Coconut Chutney | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-5-2026-12-05@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261205T123000
+DTEND;TZID=Asia/Kolkata:20261205T141500
+SUMMARY:Lunch - Day 5
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Ridge Gourd Dal | Drumstick Brinjal Sambar | Pudina Rice | Guthi Vankaya Curry | Kala Chana Masala | Finger Fryums | Lemon Water + Sabja Seeds | Potlakaya Perugu Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-5-2026-12-05@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261205T163000
+DTEND;TZID=Asia/Kolkata:20261205T181500
+SUMMARY:Snacks - Day 5
+DESCRIPTION:Mysore Bonda 2 Pcs Std Size (Less Oily) | Coconut Chutney | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-5-2026-12-05@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261205T191500
+DTEND;TZID=Asia/Kolkata:20261205T210000
+SUMMARY:Dinner - Day 5
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Fry | Beetroot Tomato Rasam | Veg Manchurian\, Noodles\, Tomato Sauce | Dhaba Style Egg Curry (Non-Veg) | Rajma Masala | Thick Curd | Green Grapes | Gongura Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-6-2026-12-06@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261206T070000
+DTEND;TZID=Asia/Kolkata:20261206T090000
+SUMMARY:Breakfast - Day 6
+DESCRIPTION:Poori (3 pcs standard size) | Rice Rava Upma (Dry) | Aloo Basin Chutney | Dal Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-6-2026-12-06@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261206T123000
+DTEND;TZID=Asia/Kolkata:20261206T141500
+SUMMARY:Lunch - Day 6
+DESCRIPTION:Beetroot & Cucumber Salad | Chapathi | White Rice | Dal Tadka | Andhra Charu | Jeera Rice | Raw Banana Fry | Turnip Spinach Curry (Punjabi Style) | Papad | Lassi | Beerakaya Chutney | Carrot Halwa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-6-2026-12-06@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261206T163000
+DTEND;TZID=Asia/Kolkata:20261206T181500
+SUMMARY:Snacks - Day 6
+DESCRIPTION:Sambar Vada 2 Pcs (Separate) | Masala Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-6-2026-12-06@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261206T191500
+DTEND;TZID=Asia/Kolkata:20261206T210000
+SUMMARY:Dinner - Day 6
+DESCRIPTION:Onions & Lemon Salad | Beetroot Chapathi | White Rice | Dal | Mix Veg Sambar | Chicken Tikka Masala (Non-Veg) | Paneer Lababdar (Veg) | Amritsari Chole | Thick Curd | Muskmelon Cut Fruit | Amla Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-7-2026-12-07@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261207T070000
+DTEND;TZID=Asia/Kolkata:20261207T090000
+SUMMARY:Breakfast - Day 7
+DESCRIPTION:Uggani + Mirchi Bajji | Moong Dal Palak Tepla (Hand Made) 2 Pcs | Groundnut Chutney | Onion Tomato Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-7-2026-12-07@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261207T123000
+DTEND;TZID=Asia/Kolkata:20261207T141500
+SUMMARY:Lunch - Day 7
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Mudda Pappu | Pachi Pulusu | Pulihora (Tamarind Rice) | Cauli Flower Fry | Chole Curry | Papad | Majjiga Pulusu | Avakaya (Mango Pickle) | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-7-2026-12-07@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261207T163000
+DTEND;TZID=Asia/Kolkata:20261207T181500
+SUMMARY:Snacks - Day 7
+DESCRIPTION:Vada Pav 2 Pcs | Mint Sauce | Cold Badam Milk (1 Medium Glass)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-7-2026-12-07@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261207T191500
+DTEND;TZID=Asia/Kolkata:20261207T210000
+SUMMARY:Dinner - Day 7
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Maharani | Drumstick Sambar | Ghee + Podi + Idly\, Coconut Chutney | Tomato Baingan Fry | Thick Curd | Banana | Red Chilli Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-8-2026-12-08@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261208T071500
+DTEND;TZID=Asia/Kolkata:20261208T091500
+SUMMARY:Breakfast - Day 8
+DESCRIPTION:Shavige Bath | Aloo Paratha (2 Pcs Thin) | Mint Coriander Chutney | Thick Curd\, Mango Pickle | White Bread+Butter+Jam | Sprouts (1 small cup) | Egg Bhurji (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-8-2026-12-08@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261208T123000
+DTEND;TZID=Asia/Kolkata:20261208T141500
+SUMMARY:Lunch - Day 8
+DESCRIPTION:Onions & Lemon Salad | Chapathi | White Rice | Dal Makhani | Chicken Fry Piece Biryani/Paneer Fry Piece Biryani | Chicken Thick Gravy / Hyderabadi Mirchi Ka Salan | Onion Raitha | Tomato Rasam | Fryums | Mint Lemon Jal Jeera Drink (200 ml) | Fresh Gongura Chutney | Vanilla Ice Cream  (Not Frozen Dessert)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-8-2026-12-08@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261208T163000
+DTEND;TZID=Asia/Kolkata:20261208T181500
+SUMMARY:Snacks - Day 8
+DESCRIPTION:Dahi Papdi Chat | Onions | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-8-2026-12-08@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261208T191500
+DTEND;TZID=Asia/Kolkata:20261208T210000
+SUMMARY:Dinner - Day 8
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Pesara Pappu | Radish Sambar | Karam Dosa (2 Pcs Thin)\, Coconut Chutney | Dondakaya Fry | Drumstick Tomato Curry | Thick Curd | Papaya Cut Fruit | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-9-2026-12-09@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261209T071500
+DTEND;TZID=Asia/Kolkata:20261209T091500
+SUMMARY:Breakfast - Day 9
+DESCRIPTION:Vegetable Moong Dal Kitchidi | Bhature - 3 Pcs Big | Peanut Chutney\, Sambar | Chole Curry | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Masala Omlet (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-9-2026-12-09@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261209T123000
+DTEND;TZID=Asia/Kolkata:20261209T141500
+SUMMARY:Lunch - Day 9
+DESCRIPTION:Boiled Chana Salad with Onion & Tomato | Chapathi | White Rice | Palak Dal | Brinjal Sambar | Ghee Rice | French Beans Potato Fry | Ghobi Masala | Fryums | Butter Milk | Sorakaya Perugu Chutney\, Ghee + Podi | Semiya Sabhudhana Kheer | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-9-2026-12-09@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261209T163000
+DTEND;TZID=Asia/Kolkata:20261209T181500
+SUMMARY:Snacks - Day 9
+DESCRIPTION:Mexican Sweet Corn Salad | Lemon Sauce | Masala Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-9-2026-12-09@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261209T191500
+DTEND;TZID=Asia/Kolkata:20261209T210000
+SUMMARY:Dinner - Day 9
+DESCRIPTION:Onions & Lemon Salad | Methi Roti | White Rice | Dal Tadka | Jeera-Milagu Rasam | Bhagara Rice | Chettinad Chicken Curry (Non-Veg) | Paneer Green Peas Masala (Veg) | Snake Gourd Poriyal | Thick Curd | Water Melon Cut Fruit | Gongura Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-10-2026-12-10@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261210T070000
+DTEND;TZID=Asia/Kolkata:20261210T090000
+SUMMARY:Breakfast - Day 10
+DESCRIPTION:Ghee Podi Dosa (2 Pcs Thin) | Pav Bhaji | Coconut Chutney\, Sambar | Mint Chutney | White Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Scrambled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-10-2026-12-10@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261210T123000
+DTEND;TZID=Asia/Kolkata:20261210T141500
+SUMMARY:Lunch - Day 10
+DESCRIPTION:Carrot & Cucumber Salad | Roti | White Rice | Amaranthus Dal | Beetroot Tomato Rasam | Bisbele Bath | Kakarakaya (Bitter Gourd) Fry | Rajma Masala | Kara Boondi | Dahi Vada | Dosakaya Tomato Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-10-2026-12-10@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261210T163000
+DTEND;TZID=Asia/Kolkata:20261210T181500
+SUMMARY:Snacks - Day 10
+DESCRIPTION:Aloo Samosa 1 Big Pc | Tomato Sauce\, Salt Mirchi | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-10-2026-12-10@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261210T191500
+DTEND;TZID=Asia/Kolkata:20261210T210000
+SUMMARY:Dinner - Day 10
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Dal Makhani | Kadamba Sambar | Mushroom Biryani | French Beans Coconut Poriyal | Aloo Mutter Curry | Thick Curd | Banana | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-11-2026-12-11@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261211T070000
+DTEND;TZID=Asia/Kolkata:20261211T090000
+SUMMARY:Breakfast - Day 11
+DESCRIPTION:Methu Vada (Big size 3pcs\, if not 4pcs) | Mix Veg Suji Bun 2 Pcs | Sambar | Coconut Chutney | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-11-2026-12-11@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261211T123000
+DTEND;TZID=Asia/Kolkata:20261211T141500
+SUMMARY:Lunch - Day 11
+DESCRIPTION:Onions & Lemon Salad | Palak Roti | White Rice | Gongura (Sorrel Leaves) Dal | Rasam | Vegetable Dum Pulav | Andhra Chicken Fry | Kaju Tomato Paneer Fry | Red Beans Curry | Trinagle Fryums | Butter Milk | Coriander + Tomato Chutney | Gulab Jamun
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-11-2026-12-11@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261211T163000
+DTEND;TZID=Asia/Kolkata:20261211T181500
+SUMMARY:Snacks - Day 11
+DESCRIPTION:Bandi Style Ragda Chat | Onion Small pieces | Ginger Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-11-2026-12-11@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261211T191500
+DTEND;TZID=Asia/Kolkata:20261211T210000
+SUMMARY:Dinner - Day 11
+DESCRIPTION:Beetroot & Carrot Salad | Chapathi | White Rice | Tomato Dal | Drumstick Sambar | Sooji Upma\, Coconut Chutney | Bottle Guard Tomato Stir Fry | Soya Chunks Masala | Thick Curd | Green Grapes | Lemon Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-12-2026-12-12@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261212T070000
+DTEND;TZID=Asia/Kolkata:20261212T090000
+SUMMARY:Breakfast - Day 12
+DESCRIPTION:Methi Poori (3 Pcs standard size) | Lemon Sevai | Aloo Mutter Curry (12)\, Chickpea Masala (26) | Coconut Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Masala Onion Omlet (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-12-2026-12-12@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261212T123000
+DTEND;TZID=Asia/Kolkata:20261212T141500
+SUMMARY:Lunch - Day 12
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Sorrel Leaves Dal (Gongura Pappu) | Drumstick Brinjal Sambar | Pudina Rice | Guthi Vankaya Curry | Ridge Gourd Fry | Finger Fryums | Lemon Water + Sabja Seeds | Potlakaya Perugu Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-12-2026-12-12@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261212T163000
+DTEND;TZID=Asia/Kolkata:20261212T181500
+SUMMARY:Snacks - Day 12
+DESCRIPTION:Boiled Peanuts with Onion/Tomato(12 ) | Boiled Black Chana with Onion/Tomato (26) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-12-2026-12-12@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261212T191500
+DTEND;TZID=Asia/Kolkata:20261212T210000
+SUMMARY:Dinner - Day 12
+DESCRIPTION:Onions & Lemon Salad | Roti | White Rice | Dal Fry | Beetroot Tomato Rasam | Veg Manchuria\, Noodles\, Tomato Sauce | Black Channa Curry | Thick Curd | Banana | Gongura Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-13-2026-12-13@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261213T070000
+DTEND;TZID=Asia/Kolkata:20261213T090000
+SUMMARY:Breakfast - Day 13
+DESCRIPTION:Uggani + Mirchi Bajji | Vegetable Daliya Kitchidi | Coconut Chutney | Mango Pickle | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-13-2026-12-13@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261213T123000
+DTEND;TZID=Asia/Kolkata:20261213T141500
+SUMMARY:Lunch - Day 13
+DESCRIPTION:Beetroot & Cucumber Salad | Chapathi | White Rice | Dal Tadka | Rasam | Jeera Rice | Raw Banana Fry | Red Rajma Masala | Papad | Butter Milk | Beerakaya Chutney | Moong Dal Payasam
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-13-2026-12-13@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261213T163000
+DTEND;TZID=Asia/Kolkata:20261213T181500
+SUMMARY:Snacks - Day 13
+DESCRIPTION:Aloo Bonda (Medium size 2 pc) | Coconut Chutney | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-13-2026-12-13@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261213T191500
+DTEND;TZID=Asia/Kolkata:20261213T210000
+SUMMARY:Dinner - Day 13
+DESCRIPTION:Onions & Lemon Salad | Lacha Paratha | White Rice | Pesara Pappu | Mix Veg Sambar | Garlic Chicken Curry (Non-Veg) | Paneer Tikka Masala (Veg) | Tomato Peas Capsicum Masala | Thick Curd | Muskmelon Cut Fruit | Mango Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-14-2026-12-14@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261214T070000
+DTEND;TZID=Asia/Kolkata:20261214T090000
+SUMMARY:Breakfast - Day 14
+DESCRIPTION:Mix Veg Utappam - 2 Pcs Std Size | Vegetable Poha | Peanut Chutney | Tomato Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-14-2026-12-14@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261214T123000
+DTEND;TZID=Asia/Kolkata:20261214T141500
+SUMMARY:Lunch - Day 14
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Mudda Pappu | Pachi Pulusu | Pulihora (Tamarind Rice) | Radish Tomato Stir Fry | Chole Curry | Papad | Majiga Pulusu | Avakaya (Mango Pickle) | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-14-2026-12-14@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261214T163000
+DTEND;TZID=Asia/Kolkata:20261214T181500
+SUMMARY:Snacks - Day 14
+DESCRIPTION:Punugulu 8 Pcs Medium Size | Groundnut/Coconut Chutney | Cold Badam Milk 150 ml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-14-2026-12-14@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261214T191500
+DTEND;TZID=Asia/Kolkata:20261214T210000
+SUMMARY:Dinner - Day 14
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Maharani | Bendakaya (Bhindi) Pulusu | Vegetable Fried Rice\, Gobhi Manchuria\, Tomato Sauce | Cabbage Beans Poriyal | Thick Curd | Fruit Custard with Custard Apple | Red Chilli Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-15-2026-12-15@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261215T071500
+DTEND;TZID=Asia/Kolkata:20261215T091500
+SUMMARY:Breakfast - Day 15
+DESCRIPTION:Shavige Bath | Paneer Paratha - 2 Pcs Thin | Peanut Chutney | Thick Curd\, Mango Pickle | Brown Bread+butter+Jam | Sprouts (1 small cup) | Egg Bhurji (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-15-2026-12-15@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261215T123000
+DTEND;TZID=Asia/Kolkata:20261215T141500
+SUMMARY:Lunch - Day 15
+DESCRIPTION:Onions & Lemon Salad | Chapathi | White Rice | Dal Fry | Chicken Dum Biryani/Paneer Dum Biryani | Chicken Thick Gravy / Hyderabadi Mirchi Ka Salan | Tomato Rasam | Onion Raitha | Triangular Fryums | Mint Lemon Jal Jeera Drink (200 ml) | Fresh Gongura Chutney | Basundhi (60 ml)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-15-2026-12-15@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261215T163000
+DTEND;TZID=Asia/Kolkata:20261215T181500
+SUMMARY:Snacks - Day 15
+DESCRIPTION:Cup Cake (Egg Less) 2 Pcs (1)\, Dahi Puri (8 Pcs)\, Onions (15\, 29) | Masala Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-15-2026-12-15@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261215T191500
+DTEND;TZID=Asia/Kolkata:20261215T210000
+SUMMARY:Dinner - Day 15
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Pesara Pappu | Radish Sambar | Ragi Idly\, Groundnut Chutney | Dondakaya Stir Fry | Vegetable Kurma Gravy | Thick Curd | Papaya Cut Fruit | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-16-2026-12-16@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261216T071500
+DTEND;TZID=Asia/Kolkata:20261216T091500
+SUMMARY:Breakfast - Day 16
+DESCRIPTION:Ghee + Veg Pongal | Bhature - 2 Pcs Big | Groundnut Chutney\, Sambar | Chole Curry | White Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-16-2026-12-16@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261216T123000
+DTEND;TZID=Asia/Kolkata:20261216T141500
+SUMMARY:Lunch - Day 16
+DESCRIPTION:Boiled Chana Salad with Onion & Tomato | Chapathi | White Rice | Palak Dal | Brinjal Sambar | Tomato Rice | Pesara Punugulu Curry (Pakka Andhra Style) | Capsicum Tomato Masala | Fryums | Butter Milk | Sorakaya Perugu Chutney | Jilebi | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-16-2026-12-16@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261216T163000
+DTEND;TZID=Asia/Kolkata:20261216T181500
+SUMMARY:Snacks - Day 16
+DESCRIPTION:Dry Maggi (Non-Sticky) | Tomato Sauce | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-16-2026-12-16@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261216T191500
+DTEND;TZID=Asia/Kolkata:20261216T210000
+SUMMARY:Dinner - Day 16
+DESCRIPTION:Onions & Lemon Salad | Roti | White Rice | Pesara Pappu | Andhra Charu | Bhagara Rice | Hyderabadi Chicken Curry (Non-Veg) | Paneer Butter Masala (Veg) | Ladies Finger Boiled Fry | Thick Curd | Water Melon Cut Fruit | Radish Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-17-2026-12-17@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261217T070000
+DTEND;TZID=Asia/Kolkata:20261217T090000
+SUMMARY:Breakfast - Day 17
+DESCRIPTION:Onion Dosa (3)\, Masala Dosa (17) - 2 Pcs Std Size | Vada Pav | Coconut Chutney | Mint Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-17-2026-12-17@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261217T123000
+DTEND;TZID=Asia/Kolkata:20261217T141500
+SUMMARY:Lunch - Day 17
+DESCRIPTION:Carrot & Cucumber Salad | Roti | White Rice | Dosakaya Pappu | Beetroot Tomato Rasam | Bisbele Bath | Kakarakaya (Bitter Gourd) Fry | Rajma Masala | Potato Chips | Dahi Vada | Dosakaya Tomato Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-17-2026-12-17@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261217T163000
+DTEND;TZID=Asia/Kolkata:20261217T181500
+SUMMARY:Snacks - Day 17
+DESCRIPTION:Aloo Samosa 1 Big Pc | Tomato Sauce\, Salt Mirchi | Ginger Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-17-2026-12-17@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261217T191500
+DTEND;TZID=Asia/Kolkata:20261217T210000
+SUMMARY:Dinner - Day 17
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Dal Makhani | Kadamba Sambar | Mushroom Biryani | Cluster Beans Coconut Fry | Aloo Mutter Curry | Thick Curd | Banana Fruit | Ginger Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-18-2026-12-18@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261218T070000
+DTEND;TZID=Asia/Kolkata:20261218T090000
+SUMMARY:Breakfast - Day 18
+DESCRIPTION:Pesarattu Thin 2 Pcs Std Size | Tomato Suji Upma | Coconut Chutney | Ginger Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Masala Onion Omlet  (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-18-2026-12-18@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261218T123000
+DTEND;TZID=Asia/Kolkata:20261218T141500
+SUMMARY:Lunch - Day 18
+DESCRIPTION:Onions & Lemon Salad | Palak Roti | White Rice | Amaranthus Dal | Pachi Pulusu | Bhagara Rice | Kadai Chicken | Kadai Paneer | Vegetable Jalfrezi | Papad | Butter Milk | Fresh Vegetable Chutney | Semiya Sabhudhana Kheer (4)\, Double ka Meeta (18)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-18-2026-12-18@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261218T163000
+DTEND;TZID=Asia/Kolkata:20261218T181500
+SUMMARY:Snacks - Day 18
+DESCRIPTION:Bhelpuri | Ginger Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-18-2026-12-18@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261218T191500
+DTEND;TZID=Asia/Kolkata:20261218T210000
+SUMMARY:Dinner - Day 18
+DESCRIPTION:Beetroot & Carrot Salad | Chapathi | White Rice | Tomato Dal | Garlic Rasam | Broken Wheat Rava Upma\, Coconut Chutney | Bottle Guard Chana Dal Fry | Aloo Mutter Curry | Thick Curd | Pine Apple Cut Fruit | Lemon Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-19-2026-12-19@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261219T070000
+DTEND;TZID=Asia/Kolkata:20261219T090000
+SUMMARY:Breakfast - Day 19
+DESCRIPTION:Medu Vada (Big size 3pcs\, if not 4pcs) | Pav Bhaji | Sambar | Coconut Chutney | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-19-2026-12-19@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261219T123000
+DTEND;TZID=Asia/Kolkata:20261219T141500
+SUMMARY:Lunch - Day 19
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Ridge Gourd Dal | Drumstick Brinjal Sambar | Pudina Rice | Guthi Vankaya Curry | Kala Chana Masala | Finger Fryums | Lemon Water + Sabja Seeds | Potlakaya Perugu Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-19-2026-12-19@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261219T163000
+DTEND;TZID=Asia/Kolkata:20261219T181500
+SUMMARY:Snacks - Day 19
+DESCRIPTION:Mysore Bonda 2 Pcs Std Size (Less Oily) | Coconut Chutney | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-19-2026-12-19@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261219T191500
+DTEND;TZID=Asia/Kolkata:20261219T210000
+SUMMARY:Dinner - Day 19
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Fry | Beetroot Tomato Rasam | Veg Manchurian\, Noodles\, Tomato Sauce | Dhaba Style Egg Curry (Non-Veg) | Rajma Masala | Thick Curd | Green Grapes | Gongura Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-20-2026-12-20@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261220T070000
+DTEND;TZID=Asia/Kolkata:20261220T090000
+SUMMARY:Breakfast - Day 20
+DESCRIPTION:Poori (3 pcs standard size) | Rice Rava Upma (Dry) | Aloo Basin Chutney | Dal Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-20-2026-12-20@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261220T123000
+DTEND;TZID=Asia/Kolkata:20261220T141500
+SUMMARY:Lunch - Day 20
+DESCRIPTION:Beetroot & Cucumber Salad | Chapathi | White Rice | Dal Tadka | Andhra Charu | Jeera Rice | Raw Banana Fry | Turnip Spinach Curry (Punjabi Style) | Papad | Lassi | Beerakaya Chutney | Carrot Halwa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-20-2026-12-20@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261220T163000
+DTEND;TZID=Asia/Kolkata:20261220T181500
+SUMMARY:Snacks - Day 20
+DESCRIPTION:Sambar Vada 2 Pcs (Separate) | Masala Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-20-2026-12-20@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261220T191500
+DTEND;TZID=Asia/Kolkata:20261220T210000
+SUMMARY:Dinner - Day 20
+DESCRIPTION:Onions & Lemon Salad | Beetroot Chapathi | White Rice | Dal | Mix Veg Sambar | Chicken Tikka Masala (Non-Veg) | Paneer Lababdar (Veg) | Amritsari Chole | Thick Curd | Muskmelon Cut Fruit | Amla Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-21-2026-12-21@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261221T070000
+DTEND;TZID=Asia/Kolkata:20261221T090000
+SUMMARY:Breakfast - Day 21
+DESCRIPTION:Uggani + Mirchi Bajji | Moong Dal Palak Tepla (Hand Made) 2 Pcs | Groundnut Chutney | Onion Tomato Chutney | Brown Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-21-2026-12-21@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261221T123000
+DTEND;TZID=Asia/Kolkata:20261221T141500
+SUMMARY:Lunch - Day 21
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Mudda Pappu | Pachi Pulusu | Pulihora (Tamarind Rice) | Cauli Flower Fry | Chole Curry | Papad | Majjiga Pulusu | Avakaya (Mango Pickle) | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-21-2026-12-21@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261221T163000
+DTEND;TZID=Asia/Kolkata:20261221T181500
+SUMMARY:Snacks - Day 21
+DESCRIPTION:Vada Pav 2 Pcs | Mint Sauce | Cold Badam Milk (1 Medium Glass)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-21-2026-12-21@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261221T191500
+DTEND;TZID=Asia/Kolkata:20261221T210000
+SUMMARY:Dinner - Day 21
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Maharani | Drumstick Sambar | Ghee + Podi + Idly\, Coconut Chutney | Tomato Baingan Fry | Thick Curd | Banana | Red Chilli Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-22-2026-12-22@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261222T071500
+DTEND;TZID=Asia/Kolkata:20261222T091500
+SUMMARY:Breakfast - Day 22
+DESCRIPTION:Shavige Bath | Aloo Paratha (2 Pcs Thin) | Mint Coriander Chutney | Thick Curd\, Mango Pickle | White Bread+Butter+Jam | Sprouts (1 small cup) | Egg Bhurji (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-22-2026-12-22@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261222T123000
+DTEND;TZID=Asia/Kolkata:20261222T141500
+SUMMARY:Lunch - Day 22
+DESCRIPTION:Onions & Lemon Salad | Chapathi | White Rice | Dal Makhani | Chicken Fry Piece Biryani/Paneer Fry Piece Biryani | Chicken Thick Gravy / Hyderabadi Mirchi Ka Salan | Onion Raitha | Tomato Rasam | Fryums | Mint Lemon Jal Jeera Drink (200 ml) | Fresh Gongura Chutney | Vanilla Ice Cream  (Not Frozen Dessert)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-22-2026-12-22@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261222T163000
+DTEND;TZID=Asia/Kolkata:20261222T181500
+SUMMARY:Snacks - Day 22
+DESCRIPTION:Dahi Papdi Chat | Onions | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-22-2026-12-22@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261222T191500
+DTEND;TZID=Asia/Kolkata:20261222T210000
+SUMMARY:Dinner - Day 22
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Pesara Pappu | Radish Sambar | Karam Dosa (2 Pcs Thin)\, Coconut Chutney | Dondakaya Fry | Drumstick Tomato Curry | Thick Curd | Papaya Cut Fruit | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-23-2026-12-23@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261223T071500
+DTEND;TZID=Asia/Kolkata:20261223T091500
+SUMMARY:Breakfast - Day 23
+DESCRIPTION:Vegetable Moong Dal Kitchidi | Bhature - 3 Pcs Big | Peanut Chutney\, Sambar | Chole Curry | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Masala Omlet (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-23-2026-12-23@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261223T123000
+DTEND;TZID=Asia/Kolkata:20261223T141500
+SUMMARY:Lunch - Day 23
+DESCRIPTION:Boiled Chana Salad with Onion & Tomato | Chapathi | White Rice | Palak Dal | Brinjal Sambar | Ghee Rice | French Beans Potato Fry | Ghobi Masala | Fryums | Butter Milk | Sorakaya Perugu Chutney\, Ghee + Podi | Semiya Sabhudhana Kheer | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-23-2026-12-23@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261223T163000
+DTEND;TZID=Asia/Kolkata:20261223T181500
+SUMMARY:Snacks - Day 23
+DESCRIPTION:Mexican Sweet Corn Salad | Lemon Sauce | Masala Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-23-2026-12-23@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261223T191500
+DTEND;TZID=Asia/Kolkata:20261223T210000
+SUMMARY:Dinner - Day 23
+DESCRIPTION:Onions & Lemon Salad | Methi Roti | White Rice | Dal Tadka | Jeera-Milagu Rasam | Bhagara Rice | Chettinad Chicken Curry (Non-Veg) | Paneer Green Peas Masala (Veg) | Snake Gourd Poriyal | Thick Curd | Water Melon Cut Fruit | Gongura Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-25-2026-12-25@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261225T070000
+DTEND;TZID=Asia/Kolkata:20261225T090000
+SUMMARY:Breakfast - Day 25
+DESCRIPTION:Ghee Podi Dosa (2 Pcs Thin) | Pav Bhaji | Coconut Chutney\, Sambar | Mint Chutney | White Bread+Butter+Jam | Ragi Malt with Salt (1 Medium Glass) | Scrambled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-25-2026-12-25@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261225T123000
+DTEND;TZID=Asia/Kolkata:20261225T141500
+SUMMARY:Lunch - Day 25
+DESCRIPTION:Carrot & Cucumber Salad | Roti | White Rice | Amaranthus Dal | Beetroot Tomato Rasam | Bisbele Bath | Kakarakaya (Bitter Gourd) Fry | Rajma Masala | Kara Boondi | Dahi Vada | Dosakaya Tomato Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-25-2026-12-25@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261225T163000
+DTEND;TZID=Asia/Kolkata:20261225T181500
+SUMMARY:Snacks - Day 25
+DESCRIPTION:Aloo Samosa 1 Big Pc | Tomato Sauce\, Salt Mirchi | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-25-2026-12-25@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261225T191500
+DTEND;TZID=Asia/Kolkata:20261225T210000
+SUMMARY:Dinner - Day 25
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Dal Makhani | Kadamba Sambar | Mushroom Biryani | French Beans Coconut Poriyal | Aloo Mutter Curry | Thick Curd | Banana | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-26-2026-12-26@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261226T070000
+DTEND;TZID=Asia/Kolkata:20261226T090000
+SUMMARY:Breakfast - Day 26
+DESCRIPTION:Methi Poori (3 Pcs standard size) | Lemon Sevai | Aloo Mutter Curry (12)\, Chickpea Masala (26) | Coconut Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Masala Onion Omlet (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-26-2026-12-26@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261226T123000
+DTEND;TZID=Asia/Kolkata:20261226T141500
+SUMMARY:Lunch - Day 26
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Sorrel Leaves Dal (Gongura Pappu) | Drumstick Brinjal Sambar | Pudina Rice | Guthi Vankaya Curry | Ridge Gourd Fry | Finger Fryums | Lemon Water + Sabja Seeds | Potlakaya Perugu Chutney | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-26-2026-12-26@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261226T163000
+DTEND;TZID=Asia/Kolkata:20261226T181500
+SUMMARY:Snacks - Day 26
+DESCRIPTION:Boiled Peanuts with Onion/Tomato(12 ) | Boiled Black Chana with Onion/Tomato (26) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-26-2026-12-26@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261226T191500
+DTEND;TZID=Asia/Kolkata:20261226T210000
+SUMMARY:Dinner - Day 26
+DESCRIPTION:Onions & Lemon Salad | Roti | White Rice | Dal Fry | Beetroot Tomato Rasam | Veg Manchuria\, Noodles\, Tomato Sauce | Black Channa Curry | Thick Curd | Banana | Gongura Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-27-2026-12-27@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261227T070000
+DTEND;TZID=Asia/Kolkata:20261227T090000
+SUMMARY:Breakfast - Day 27
+DESCRIPTION:Uggani + Mirchi Bajji | Vegetable Daliya Kitchidi | Coconut Chutney | Mango Pickle | Brown Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-27-2026-12-27@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261227T123000
+DTEND;TZID=Asia/Kolkata:20261227T141500
+SUMMARY:Lunch - Day 27
+DESCRIPTION:Beetroot & Cucumber Salad | Chapathi | White Rice | Dal Tadka | Rasam | Jeera Rice | Raw Banana Fry | Red Rajma Masala | Papad | Butter Milk | Beerakaya Chutney | Moong Dal Payasam
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-27-2026-12-27@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261227T163000
+DTEND;TZID=Asia/Kolkata:20261227T181500
+SUMMARY:Snacks - Day 27
+DESCRIPTION:Aloo Bonda (Medium size 2 pc) | Coconut Chutney | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-27-2026-12-27@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261227T191500
+DTEND;TZID=Asia/Kolkata:20261227T210000
+SUMMARY:Dinner - Day 27
+DESCRIPTION:Onions & Lemon Salad | Lacha Paratha | White Rice | Pesara Pappu | Mix Veg Sambar | Garlic Chicken Curry (Non-Veg) | Paneer Tikka Masala (Veg) | Tomato Peas Capsicum Masala | Thick Curd | Muskmelon Cut Fruit | Mango Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-28-2026-12-28@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261228T070000
+DTEND;TZID=Asia/Kolkata:20261228T090000
+SUMMARY:Breakfast - Day 28
+DESCRIPTION:Mix Veg Utappam - 2 Pcs Std Size | Vegetable Poha | Peanut Chutney | Tomato Chutney | White Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-28-2026-12-28@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261228T123000
+DTEND;TZID=Asia/Kolkata:20261228T141500
+SUMMARY:Lunch - Day 28
+DESCRIPTION:Carrot & Cucumber Salad | Pulka | White Rice | Mudda Pappu | Pachi Pulusu | Pulihora (Tamarind Rice) | Radish Tomato Stir Fry | Chole Curry | Papad | Majiga Pulusu | Avakaya (Mango Pickle) | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-28-2026-12-28@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261228T163000
+DTEND;TZID=Asia/Kolkata:20261228T181500
+SUMMARY:Snacks - Day 28
+DESCRIPTION:Punugulu 8 Pcs Medium Size | Groundnut/Coconut Chutney | Cold Badam Milk 150 ml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-28-2026-12-28@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261228T191500
+DTEND;TZID=Asia/Kolkata:20261228T210000
+SUMMARY:Dinner - Day 28
+DESCRIPTION:Beetroot & Carrot Salad | Roti | White Rice | Dal Maharani | Bendakaya (Bhindi) Pulusu | Vegetable Fried Rice\, Gobhi Manchuria\, Tomato Sauce | Cabbage Beans Poriyal | Thick Curd | Fruit Custard with Custard Apple | Red Chilli Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-29-2026-12-29@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261229T071500
+DTEND;TZID=Asia/Kolkata:20261229T091500
+SUMMARY:Breakfast - Day 29
+DESCRIPTION:Shavige Bath | Paneer Paratha - 2 Pcs Thin | Peanut Chutney | Thick Curd\, Mango Pickle | Brown Bread+butter+Jam | Sprouts (1 small cup) | Egg Bhurji (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-29-2026-12-29@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261229T123000
+DTEND;TZID=Asia/Kolkata:20261229T141500
+SUMMARY:Lunch - Day 29
+DESCRIPTION:Onions & Lemon Salad | Chapathi | White Rice | Dal Fry | Chicken Dum Biryani/Paneer Dum Biryani | Chicken Thick Gravy / Hyderabadi Mirchi Ka Salan | Tomato Rasam | Onion Raitha | Triangular Fryums | Mint Lemon Jal Jeera Drink (200 ml) | Fresh Gongura Chutney | Basundhi (60 ml)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-29-2026-12-29@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261229T163000
+DTEND;TZID=Asia/Kolkata:20261229T181500
+SUMMARY:Snacks - Day 29
+DESCRIPTION:Cup Cake (Egg Less) 2 Pcs (1)\, Dahi Puri (8 Pcs)\, Onions (15\, 29) | Masala Tea/Coffee/Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-29-2026-12-29@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261229T191500
+DTEND;TZID=Asia/Kolkata:20261229T210000
+SUMMARY:Dinner - Day 29
+DESCRIPTION:Beetroot & Carrot Salad | Pulka | White Rice | Pesara Pappu | Radish Sambar | Ragi Idly\, Groundnut Chutney | Dondakaya Stir Fry | Vegetable Kurma Gravy | Thick Curd | Papaya Cut Fruit | Tomato Pickle | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Breakfast---Day-30-2026-12-30@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261230T071500
+DTEND;TZID=Asia/Kolkata:20261230T091500
+SUMMARY:Breakfast - Day 30
+DESCRIPTION:Ghee + Veg Pongal | Bhature - 2 Pcs Big | Groundnut Chutney\, Sambar | Chole Curry | White Bread+Butter+Jam | Sprouts (1 small cup) | Boiled Egg (Non-Veg) | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Lunch---Day-30-2026-12-30@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261230T123000
+DTEND;TZID=Asia/Kolkata:20261230T141500
+SUMMARY:Lunch - Day 30
+DESCRIPTION:Boiled Chana Salad with Onion & Tomato | Chapathi | White Rice | Palak Dal | Brinjal Sambar | Tomato Rice | Pesara Punugulu Curry (Pakka Andhra Style) | Capsicum Tomato Masala | Fryums | Butter Milk | Sorakaya Perugu Chutney | Jilebi | Ghee + Podi
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Snacks---Day-30-2026-12-30@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261230T163000
+DTEND;TZID=Asia/Kolkata:20261230T181500
+SUMMARY:Snacks - Day 30
+DESCRIPTION:Dry Maggi (Non-Sticky) | Tomato Sauce | Tea | Coffee | Milk
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:Dinner---Day-30-2026-12-30@vit-ap-mess
+DTSTART;TZID=Asia/Kolkata:20261230T191500
+DTEND;TZID=Asia/Kolkata:20261230T210000
+SUMMARY:Dinner - Day 30
+DESCRIPTION:Onions & Lemon Salad | Roti | White Rice | Pesara Pappu | Andhra Charu | Bhagara Rice | Hyderabadi Chicken Curry (Non-Veg) | Paneer Butter Masala (Veg) | Ladies Finger Boiled Fry | Thick Curd | Water Melon Cut Fruit | Radish Fresh Chutney | Milk + Cofee Powder
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
